@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dyiveyiwynurb"]
+
+[ext_resource type="Script" uid="uid://c1giws8uwqx1o" path="res://scenes/menus/title_screen/title_screen.gd" id="1_ri6bm"]
+[ext_resource type="Texture2D" uid="uid://bdtko6btfp8m0" path="res://ui/theme/res/deltarune.png" id="2_lksgi"]
+[ext_resource type="Texture2D" uid="uid://b0mx4qepjjvn" path="res://globals/global/res/heart.png" id="2_vuv2h"]
+[ext_resource type="Script" uid="uid://gawjw4foing4" path="res://ui/menu_soul.gd" id="4_lksgi"]
+
+[node name="TitleScreen" type="Node2D" unique_id=2067325419]
+script = ExtResource("1_ri6bm")
+
+[node name="HorizontalLogo" type="Sprite2D" parent="." unique_id=2085091629]
+position = Vector2(318, 144.00002)
+scale = Vector2(0.9640411, 1.1695652)
+texture = ExtResource("2_lksgi")
+
+[node name="Play" type="Button" parent="." unique_id=1127052613]
+custom_minimum_size = Vector2(128, 0)
+offset_left = 256.0
+offset_top = 247.0
+offset_right = 384.0
+offset_bottom = 295.0
+focus_neighbor_top = NodePath("../Quit")
+focus_neighbor_bottom = NodePath("../Quit")
+mouse_filter = 2
+theme_override_font_sizes/font_size = 48
+text = "PLAY"
+
+[node name="Quit" type="Button" parent="." unique_id=1931150201]
+custom_minimum_size = Vector2(128, 0)
+offset_left = 256.0
+offset_top = 313.0
+offset_right = 384.0
+offset_bottom = 361.0
+focus_neighbor_top = NodePath("../Play")
+focus_neighbor_bottom = NodePath("../Play")
+mouse_filter = 2
+theme_override_font_sizes/font_size = 48
+text = "QUIT"
+
+[node name="Heart" type="Sprite2D" parent="." unique_id=2024894381]
+position = Vector2(241, 272)
+scale = Vector2(2, 2)
+texture = ExtResource("2_vuv2h")
+script = ExtResource("4_lksgi")
+
+[connection signal="focus_entered" from="Play" to="." method="_on_play_focus_entered"]
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="focus_entered" from="Quit" to="." method="_on_quit_focus_entered"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]

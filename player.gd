@@ -1,0 +1,52 @@
+extends CharacterBody2D
+
+@export var speed := 100.0
+
+@onready var sprite := $AnimatedSprite2D
+
+var last_direction := Vector2.DOWN
+
+func _physics_process(_delta):
+	var direction := Vector2.ZERO
+
+	direction.x = Input.get_axis("ui_left", "ui_right")
+	direction.y = Input.get_axis("ui_up", "ui_down")
+
+	if direction != Vector2.ZERO:
+		last_direction = direction
+		direction = direction.normalized()
+
+	velocity = direction * speed
+	move_and_slide()
+
+	update_animation(direction)
+
+
+func update_animation(direction: Vector2):
+	if direction == Vector2.ZERO:
+		play_idle()
+		return
+
+	if abs(direction.x) > abs(direction.y):
+		if direction.x > 0:
+			sprite.play("walk_right")
+		else:
+			sprite.play("walk_left")
+	else:
+		if direction.y > 0:
+			sprite.play("walk_down")
+		else:
+			sprite.play("walk_up")
+
+
+func play_idle():
+	if abs(last_direction.x) > abs(last_direction.y):
+		if last_direction.x > 0:
+			sprite.play("idle_right")
+		else:
+			sprite.play("idle_left")
+	else:
+		if last_direction.y > 0:
+			sprite.play("idle_down")
+		else:
+			sprite.play("idle_up")

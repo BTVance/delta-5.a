@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://ojkn46n4bkow"]
+
+[ext_resource type="Script" uid="uid://bm4l432hfbw25" path="res://scenes/introscene/introscene.gd" id="1_noha5"]
+[ext_resource type="Texture2D" uid="uid://bg6q3xab6frsc" path="res://scenes/introscene/andyfalling.png" id="1_oyr24"]
+[ext_resource type="AudioStream" uid="uid://dy5tti6jbg3kl" path="res://globals/sounds/music/andyfall.ogg" id="2_tyul0"]
+
+[sub_resource type="Animation" id="Animation_oyr24"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_tyul0"]
+resource_name = "fall"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.2, 0.2)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 12.566371]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_noha5"]
+_data = {
+&"RESET": SubResource("Animation_oyr24"),
+&"fall": SubResource("Animation_tyul0")
+}
+
+[node name="introscene" type="Node2D" unique_id=319527134]
+script = ExtResource("1_noha5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1675975851]
+texture = ExtResource("1_oyr24")
+
+[node name="Camera2D" type="Camera2D" parent="Sprite2D" unique_id=916779535]
+zoom = Vector2(3, 3)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=933348003]
+libraries/ = SubResource("AnimationLibrary_noha5")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1949201888]
+stream = ExtResource("2_tyul0")
+autoplay = true
