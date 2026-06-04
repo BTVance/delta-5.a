@@ -1,6 +1,3 @@
-<p align="center">
-	<img src="ui/theme/res/horizontal_logo.png" width="1024" filtering="nearest_neighbor">
-</p>
 
 # About
 This is a remake of Deltarune's battle system in Godot 4 that I've been working on for the past few weeks. Its still missing some important features like magic and better animations, but I plan to add some of those soon. Feel free to open any issues or pull requests, I should be able to get to them fairly quickly.
