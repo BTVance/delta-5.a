@@ -164,7 +164,7 @@ func monster_killed(p_monster: Monster, p_context: DefeatContext) -> void:
 		var money : int = floori((total_money * Global.chapter / 4) * money_multiplier)
 		Global.display_text.emit("  * You won!\n[color=#000]----[/color]Got %d EXP and %dD$." % [total_xp, money], true)
 		await Global.text_finished
-		Global.change_to_scene("res://scenes/menus/win_screen/win_screen.tscn")
+		Global.change_to_scene(Global.return_scene)
 
 func delete_monster(p_monster: Monster, p_context: DefeatContext) -> void:
 	var monster_index := monsters.find(p_monster)

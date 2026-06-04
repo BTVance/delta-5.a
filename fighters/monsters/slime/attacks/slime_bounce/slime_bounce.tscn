@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://b5v4rpycevwhc"]
+[gd_scene format=3 uid="uid://b5v4rpycevwhc"]
 
 [ext_resource type="Script" uid="uid://du6lkqykgo8k3" path="res://fighters/monsters/slime/attacks/slime_bounce/slime_bounce.gd" id="1_m0puf"]
 [ext_resource type="Script" uid="uid://l1dijweo3y2y" path="res://pellets/pellet.gd" id="2_177tv"]
@@ -7,20 +7,20 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rw1s2"]
 size = Vector2(36, 31)
 
-[node name="SlimeBounce" type="Node2D"]
+[node name="SlimeBounce" type="Node2D" unique_id=372389605]
 script = ExtResource("1_m0puf")
 
-[node name="Pellet" type="Area2D" parent="."]
+[node name="Pellet" type="Area2D" parent="." unique_id=2042367451]
 collision_layer = 2
 input_pickable = false
 script = ExtResource("2_177tv")
 damage = 24
 metadata/_custom_type_script = "uid://l1dijweo3y2y"
 
-[node name="Sprite" type="Sprite2D" parent="Pellet"]
+[node name="Sprite" type="Sprite2D" parent="Pellet" unique_id=1732991443]
 texture = ExtResource("3_rw1s2")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pellet"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pellet" unique_id=334223628]
 position = Vector2(0, 2.5)
 shape = SubResource("RectangleShape2D_rw1s2")
 

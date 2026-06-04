@@ -50,3 +50,6 @@ func play_idle():
 			sprite.play("idle_down")
 		else:
 			sprite.play("idle_up")
+
+func _ready():
+	print("PLAYER ACTIVE")

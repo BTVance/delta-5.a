@@ -398,7 +398,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_criu7")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_a076f"]
-size = Vector2(19, 25)
+size = Vector2(17, 33.5)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nnj58"]
 atlas = ExtResource("3_dhsp4")
@@ -564,11 +564,11 @@ tile_set = SubResource("TileSet_nnj58")
 
 [node name="TileMapLayer (walls)" type="TileMapLayer" parent="." unique_id=1027557909]
 
-[node name="Player" type="CharacterBody2D" parent="." unique_id=364576230]
+[node name="Player" type="CharacterBody2D" parent="." unique_id=364576230 groups=["player"]]
 script = ExtResource("2_662u0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=956985850]
-position = Vector2(1, 0)
+position = Vector2(-0.5, 4.25)
 shape = SubResource("RectangleShape2D_a076f")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1415978235]
@@ -583,4 +583,4 @@ animation = &"walk_up"
 frame_progress = 0.058671623
 
 [node name="SlimeOverworld" parent="." unique_id=1208925573 instance=ExtResource("5_dhsp4")]
-position = Vector2(325, -20)
+position = Vector2(96, -20)

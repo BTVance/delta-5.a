@@ -1,5 +1,10 @@
 extends Node
 
+# Stores scene and current position 
+
+var return_scene := ""
+var return_position := Vector2.ZERO
+
 enum {
 	FIGHT, ACT, ITEM, SPARE, DEFEND
 }
