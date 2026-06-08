@@ -9,7 +9,7 @@ shader = ExtResource("2_3nv5i")
 shader_parameter/flash = 0.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7iynb"]
-radius = 26.076809
+radius = 26.476404
 
 [node name="SlimeOverworld" type="Area2D" unique_id=1208925573]
 script = ExtResource("1_7iynb")
@@ -21,5 +21,5 @@ texture = ExtResource("3_1mf10")
 hframes = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=795673380]
-position = Vector2(0, 21)
+position = Vector2(0, 20)
 shape = SubResource("CircleShape2D_7iynb")

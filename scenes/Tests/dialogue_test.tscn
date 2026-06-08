@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cy3hkr7xuamvi"]
+
+[ext_resource type="Script" uid="uid://cpachbeqhri3e" path="res://scenes/Tests/dialogue_test.gd" id="1_cxhjd"]
+[ext_resource type="PackedScene" uid="uid://2oijxdi7n01j" path="res://scenes/DialogueBox/dialogue_box.tscn" id="2_o6pws"]
+
+[node name="dialogue_test" type="CanvasLayer" unique_id=910146890]
+script = ExtResource("1_cxhjd")
+
+[node name="DialogueBox" parent="." unique_id=596529098 instance=ExtResource("2_o6pws")]

@@ -6,6 +6,8 @@ extends CharacterBody2D
 
 var last_direction := Vector2.DOWN
 
+var interact_target = null
+
 func _physics_process(_delta):
 	var direction := Vector2.ZERO
 
@@ -50,6 +52,12 @@ func play_idle():
 			sprite.play("idle_down")
 		else:
 			sprite.play("idle_up")
+			
+		
+func _unhandled_input(event):
+	if event.is_action_pressed("confirm"):
+		if Global.displaying_text:
+			return
 
-func _ready():
-	print("PLAYER ACTIVE")
+		if interact_target:
+			interact_target.talk()

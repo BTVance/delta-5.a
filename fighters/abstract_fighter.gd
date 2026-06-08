@@ -34,8 +34,8 @@ var current_hp := 0:
 @export var armors: Array[Equippable]
 @export var battle : Battle
 
-@export_node_path("Sprite2D") var main_sprite: NodePath
-var sprite: Sprite2D
+@export_node_path("CanvasItem") var main_sprite: NodePath
+var sprite: CanvasItem
 var mat: ShaderMaterial
 
 func create_shader(shaderName : String) -> void:

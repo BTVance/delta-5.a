@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://bj5t7lq4a0jb5"]
+
+[ext_resource type="Texture2D" uid="uid://c45jgu0qvqqdd" path="res://scenes/enemies/mifrog/hairfrog_0000.png" id="1_5v3s0"]
+[ext_resource type="Script" uid="uid://cydshl80qwqrx" path="res://scenes/enemies/mifrog/mifrog.gd" id="1_e4cee"]
+[ext_resource type="Texture2D" uid="uid://bl1dyq2yp3u7w" path="res://scenes/enemies/mifrog/hairfrog_0001.png" id="2_e4cee"]
+[ext_resource type="Texture2D" uid="uid://c5qriarl3a63q" path="res://scenes/enemies/mifrog/hairfrog_0002.png" id="3_fne7q"]
+[ext_resource type="Texture2D" uid="uid://bw1c2fwq75lor" path="res://scenes/enemies/mifrog/hairfrog_0003.png" id="4_5phiv"]
+[ext_resource type="Texture2D" uid="uid://dei2y4lcqjkbi" path="res://scenes/enemies/mifrog/hairfrog_0004.png" id="5_618mv"]
+[ext_resource type="Texture2D" uid="uid://duc30nal0p6u0" path="res://scenes/enemies/mifrog/hairfrog_0005.png" id="6_h6ube"]
+[ext_resource type="Texture2D" uid="uid://ddyy5ux7ub73l" path="res://scenes/enemies/mifrog/hairfrog_0006.png" id="7_istu6"]
+[ext_resource type="Texture2D" uid="uid://dvg6wdr5e6fol" path="res://scenes/enemies/mifrog/hairfrog_0007.png" id="8_lm51s"]
+[ext_resource type="Script" uid="uid://bayrspamlfv1s" path="res://scenes/enemies/mifrog/talkarea.gd" id="10_fne7q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e4cee"]
+size = Vector2(38, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fne7q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5v3s0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_e4cee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_fne7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5phiv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_618mv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_h6ube")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_istu6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_lm51s")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5phiv"]
+size = Vector2(59, 62)
+
+[node name="Mifrog" type="CharacterBody2D" unique_id=1203025752]
+script = ExtResource("1_e4cee")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2143984522]
+shape = SubResource("RectangleShape2D_e4cee")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1189053357]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_fne7q")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.75755906
+
+[node name="talkarea" type="Area2D" parent="." unique_id=52095506]
+collision_layer = 2
+script = ExtResource("10_fne7q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="talkarea" unique_id=93320095]
+shape = SubResource("RectangleShape2D_5phiv")
+
+[connection signal="body_entered" from="talkarea" to="talkarea" method="_on_body_entered"]

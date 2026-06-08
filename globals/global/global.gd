@@ -135,3 +135,19 @@ class SoulState extends Resource:
 		reset_type()
 		reset_rotation()
 		return self
+# Overworld dialogue controller
+var dialogue_lines: Array[String] = []
+var dialogue_index := 0
+
+func start_dialogue(lines: Array[String]) -> void:
+	dialogue_lines = lines
+	dialogue_index = 0
+	show_next_line()
+
+func show_next_line() -> void:
+	if dialogue_index >= dialogue_lines.size():
+		text_finished.emit()
+		return
+
+	display_text.emit(dialogue_lines[dialogue_index], true)
+	dialogue_index += 1

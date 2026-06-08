@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://0qkx1mmnupjt"]
+
+[ext_resource type="PackedScene" uid="uid://2oijxdi7n01j" path="res://scenes/DialogueBox/dialogue_box.tscn" id="1_5du4w"]
+
+[node name="Overworlddialoguebox" type="CanvasLayer" unique_id=1165932436]
+
+[node name="DialogueBox" parent="." unique_id=596529098 instance=ExtResource("1_5du4w")]

@@ -27,6 +27,7 @@ var tp := 0.0:
 		tp_changed.emit()
 
 func _ready() -> void:
+	await get_tree().process_frame
 	Global.current_battle = self
 	if monsters.is_empty():
 		monsters = Global.chosen_monsters

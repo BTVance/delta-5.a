@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://s3b8ossymlfv" path="res://fighters/characters/red/red.tscn" id="3_pggh3"]
 [ext_resource type="Resource" uid="uid://c4gdp8ayox0il" path="res://holdables/equippables/weapons/wood_blade.tres" id="3_slti3"]
 [ext_resource type="Resource" uid="uid://c7jk071pogimy" path="res://holdables/equippables/armors/amber_card.tres" id="3_u5orj"]
+[ext_resource type="PackedScene" uid="uid://bb2qi8e7rpj1j" path="res://fighters/characters/andy/andy.tscn" id="4_0qgje"]
 [ext_resource type="Resource" uid="uid://diunmk8v3dbjq" path="res://holdables/equippables/weapons/spooky_sword.tres" id="4_hsrc4"]
 [ext_resource type="Resource" uid="uid://bmxitgvjg0ble" path="res://holdables/equippables/armors/iron_shackle.tres" id="4_slti3"]
 [ext_resource type="Resource" uid="uid://c0yrdiysbiq0i" path="res://holdables/equippables/armors/white_ribbon.tres" id="5_hsrc4"]
@@ -17,7 +18,7 @@
 
 [node name="CustomizeBattle" type="Node2D" unique_id=1286357729]
 script = ExtResource("1_myn3y")
-characters = Array[PackedScene]([ExtResource("2_2i0nk"), ExtResource("3_pggh3")])
+characters = Array[PackedScene]([ExtResource("2_2i0nk"), ExtResource("3_pggh3"), ExtResource("4_0qgje")])
 weapons = Array[ExtResource("2_g0rt7")]([ExtResource("3_slti3"), ExtResource("4_hsrc4")])
 armors = Array[ExtResource("2_g0rt7")]([ExtResource("3_u5orj"), ExtResource("4_slti3"), ExtResource("5_hsrc4")])
 

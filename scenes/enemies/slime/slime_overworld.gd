@@ -1,17 +1,22 @@
 extends Area2D
 
-@export var enemy_scene := "res://fighters/monsters/slime/slime.tscn"
+const SLIME_BATTLE := preload("res://fighters/monsters/slime/slime.tscn")
+
+func _ready():
+	body_entered.connect(_on_body_entered)
 
 func _on_body_entered(body):
-	if body.name != "Player":
+	print("ENTERED:", body.name)
+
+	if not body.is_in_group("player"):
+		print("NOT PLAYER")
 		return
 
-	GameManager.return_scene_path = get_tree().current_scene.scene_file_path
-	GameManager.player_position = body.global_position
-	GameManager.enemy_scene = enemy_scene
+	print("START BATTLE")
 
-	await SceneFader.fade_to_black()
+	Global.chosen_monsters = [
+		SLIME_BATTLE.instantiate()
+	]
 
-	get_tree().change_scene_to_file(
-		"res://scenes/battle/battle_scene.tscn"
-	)
+	Global.change_to_scene("res://scenes/battle/battle.tscn")
+#Global.change_to_scene("res://scenes/battle/battle.tscn")

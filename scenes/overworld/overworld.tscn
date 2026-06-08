@@ -4,7 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://dlmu1hudnnnfh" path="res://redforest.png" id="1_jvs31"]
 [ext_resource type="Script" uid="uid://dsf5k7wakqspg" path="res://player.gd" id="2_662u0"]
 [ext_resource type="Texture2D" uid="uid://csuon31l0f0d2" path="res://andysprite(2).png" id="3_dhsp4"]
-[ext_resource type="PackedScene" uid="uid://30iorvs0pcc0" path="res://scenes/enemies/slime/slime_overworld.tscn" id="5_dhsp4"]
+[ext_resource type="PackedScene" uid="uid://bj5t7lq4a0jb5" path="res://scenes/enemies/mifrog/mifrog.tscn" id="6_0wbp6"]
+[ext_resource type="PackedScene" uid="uid://30iorvs0pcc0" path="res://scenes/enemies/slime/slime_overworld.tscn" id="6_b1b42"]
+[ext_resource type="PackedScene" uid="uid://2oijxdi7n01j" path="res://scenes/DialogueBox/dialogue_box.tscn" id="7_0wbp6"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_criu7"]
 texture = ExtResource("1_jvs31")
@@ -565,6 +567,7 @@ tile_set = SubResource("TileSet_nnj58")
 [node name="TileMapLayer (walls)" type="TileMapLayer" parent="." unique_id=1027557909]
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=364576230 groups=["player"]]
+collision_mask = 2
 script = ExtResource("2_662u0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=956985850]
@@ -582,5 +585,14 @@ sprite_frames = SubResource("SpriteFrames_w0qnv")
 animation = &"walk_up"
 frame_progress = 0.058671623
 
-[node name="SlimeOverworld" parent="." unique_id=1208925573 instance=ExtResource("5_dhsp4")]
-position = Vector2(96, -20)
+[node name="SlimeOverworld" parent="." unique_id=1208925573 instance=ExtResource("6_b1b42")]
+position = Vector2(314, -22)
+
+[node name="Mifrog" parent="." unique_id=1026187132 instance=ExtResource("6_0wbp6")]
+position = Vector2(82, -3)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=516724778]
+
+[node name="DialogueBox" parent="CanvasLayer" unique_id=596529098 instance=ExtResource("7_0wbp6")]
+offset_top = -680.0
+offset_bottom = -480.0

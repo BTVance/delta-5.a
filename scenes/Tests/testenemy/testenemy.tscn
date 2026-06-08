@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://iyy25vmndi5t"]
+
+[ext_resource type="Script" uid="uid://dkbqhfhyxpn6m" path="res://scenes/Tests/testenemy/testenemy.gd" id="1_jybr8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dqcum"]
+
+[node name="testenemy" type="Area2D" unique_id=509515554]
+script = ExtResource("1_jybr8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=745139054]
+shape = SubResource("CircleShape2D_dqcum")
