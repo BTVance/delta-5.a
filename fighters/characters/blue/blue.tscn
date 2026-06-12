@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://koaov6uan8c3"]
+[gd_scene format=3 uid="uid://koaov6uan8c3"]
 
 [ext_resource type="Script" uid="uid://jit0je10t72y" path="res://fighters/characters/blue/blue.gd" id="1_hgvxa"]
 [ext_resource type="Texture2D" uid="uid://jthlsjuluo7b" path="res://fighters/characters/blue/res/char_icon.png" id="2_t3yiv"]
@@ -202,7 +202,8 @@ _data = {
 &"prep_attack": SubResource("Animation_j2q4k")
 }
 
-[node name="Blue" type="Node2D"]
+[node name="Blue" type="Node2D" unique_id=303207898]
+position = Vector2(1, 0)
 script = ExtResource("1_hgvxa")
 main_color = Color(0.118812, 0.590326, 0.738951, 1)
 icon_color = Color(0.353656, 0.485358, 0.879101, 1)
@@ -216,12 +217,10 @@ base_fighter_stats = Dictionary[int, int]({
 main_sprite = NodePath("BlueRobot")
 metadata/_custom_type_script = "uid://d1ho1nqa4x7fm"
 
-[node name="BlueRobot" type="Sprite2D" parent="."]
+[node name="BlueRobot" type="Sprite2D" parent="." unique_id=154149151]
 scale = Vector2(2, 2)
 texture = ExtResource("3_hgvxa")
 hframes = 13
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_hgvxa")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=661996161]
+libraries/ = SubResource("AnimationLibrary_hgvxa")

@@ -9,6 +9,11 @@ var last_direction := Vector2.DOWN
 var interact_target = null
 
 func _physics_process(_delta):
+	if Global.player_locked:
+		velocity = Vector2.ZERO
+		play_idle()
+		move_and_slide()
+		return
 	var direction := Vector2.ZERO
 
 	direction.x = Input.get_axis("ui_left", "ui_right")
@@ -57,6 +62,7 @@ func play_idle():
 func _unhandled_input(event):
 	if event.is_action_pressed("confirm"):
 		if Global.displaying_text:
+			Global.show_next_line()
 			return
 
 		if interact_target:

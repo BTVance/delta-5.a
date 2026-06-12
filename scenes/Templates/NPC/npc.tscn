@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bbcw5fricicbn"]
+
+[ext_resource type="Script" uid="uid://ccbp1p56qwyl7" path="res://scenes/Templates/NPC/npc.gd" id="1_sifga"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lictl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fb6al"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8lcl6"]
+size = Vector2(29, 29)
+
+[node name="Npc" type="CharacterBody2D" unique_id=674061768]
+script = ExtResource("1_sifga")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=626304400]
+sprite_frames = SubResource("SpriteFrames_lictl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=85663079]
+shape = SubResource("RectangleShape2D_fb6al")
+
+[node name="TalkArea" type="Area2D" parent="." unique_id=369959903]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TalkArea" unique_id=1116612872]
+position = Vector2(-0.5, -0.5)
+shape = SubResource("RectangleShape2D_8lcl6")
+
+[connection signal="area_entered" from="TalkArea" to="." method="_on_talkarea_body_entered"]
+[connection signal="area_exited" from="TalkArea" to="." method="_on_talk_area_area_exited"]
+[connection signal="area_exited" from="TalkArea" to="." method="_on_talkarea_body_exited"]

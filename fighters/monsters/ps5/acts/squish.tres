@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Act" format=3 uid="uid://ddkbdnlvfym8b"]
+
+[ext_resource type="Script" uid="uid://bwvvm6kvpsqi1" path="res://fighters/act.gd" id="1_qnd7y"]
+
+[resource]
+script = ExtResource("1_qnd7y")
+title = "Squish"
+text = "  * You tried to squish the PS5  like a bug!
+  * Your foot kinda hurts now."
+spare_percent = 5
+metadata/_custom_type_script = "uid://bwvvm6kvpsqi1"

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bu4shuado4hld"
-path="res://.godot/imported/horizontal_logo_pixel_perfect.png-66d91bc78be8e5bf1643b22befdc5205.ctex"
+uid="uid://u545add77qxf"
+path="res://.godot/imported/spinngroachspritesheet.png-cab88ca25fbe96213558537863ebb1bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/theme/res/horizontal_logo_pixel_perfect.png"
-dest_files=["res://.godot/imported/horizontal_logo_pixel_perfect.png-66d91bc78be8e5bf1643b22befdc5205.ctex"]
+source_file="res://fighters/monsters/ps5/res/spinngroachspritesheet.png"
+dest_files=["res://.godot/imported/spinngroachspritesheet.png-cab88ca25fbe96213558537863ebb1bf.ctex"]
 
 [params]
 

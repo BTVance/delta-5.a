@@ -23,8 +23,8 @@ run/max_fps=30
 boot_splash/bg_color=Color(0, 0, 0, 1)
 boot_splash/stretch_mode=0
 boot_splash/use_filter=false
-boot_splash/image="uid://bu4shuado4hld"
-config/icon="uid://boqqgdwprwmta"
+boot_splash/image="uid://c63ai4f4lswbf"
+config/icon="uid://c63ai4f4lswbf"
 
 [audio]
 

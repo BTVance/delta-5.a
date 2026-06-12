@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlmu1hudnnnfh"
-path="res://.godot/imported/redforest.png-de2574e37fd534c53d3229cc33700ac7.ctex"
+uid="uid://6lhofv5cjxmq"
+path="res://.godot/imported/piss_0010.png-26b342e8190ca5516c9ed17fa895acdf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://redforest.png"
-dest_files=["res://.godot/imported/redforest.png-de2574e37fd534c53d3229cc33700ac7.ctex"]
+source_file="res://fighters/monsters/ps5/res/ps5box/piss_0010.png"
+dest_files=["res://.godot/imported/piss_0010.png-26b342e8190ca5516c9ed17fa895acdf.ctex"]
 
 [params]
 

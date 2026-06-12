@@ -59,6 +59,11 @@ var actions: Array[Action] = []
 var continue_battle := true
 
 func _ready() -> void:
+	print("PARTY SIZE:", Global.characters.size())
+	print("PARTY:", Global.characters)
+	if Global.characters.is_empty():
+		printerr("No characters in Global.characters. ")
+		return
 	for character: Character in Global.characters:
 		var char_menu := preload("res://ui/battle/char_menu/char_menu.tscn").instantiate()
 		char_menu.set_from_character(character)

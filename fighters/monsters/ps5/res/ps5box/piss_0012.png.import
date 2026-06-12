@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://spg6v4svn84l"
-path="res://.godot/imported/andybattle(1).png-83ba1bd0ace780217cdfd86780f924a3.ctex"
+uid="uid://cx4ulyh24m8hl"
+path="res://.godot/imported/piss_0012.png-caaecaf85e740510d4d22794d69b8ed6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://andybattle(1).png"
-dest_files=["res://.godot/imported/andybattle(1).png-83ba1bd0ace780217cdfd86780f924a3.ctex"]
+source_file="res://fighters/monsters/ps5/res/ps5box/piss_0012.png"
+dest_files=["res://.godot/imported/piss_0012.png-caaecaf85e740510d4d22794d69b8ed6.ctex"]
 
 [params]
 

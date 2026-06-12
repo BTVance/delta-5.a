@@ -19,7 +19,7 @@ func _on_play_pressed() -> void:
 	Global.items = [
 		dark_candy, dark_candy, dark_candy, dark_candy, dark_candy, dark_candy, dark_candy, dark_candy
 	]
-	Global.change_to_scene("res://scenes/overworld/overworld.tscn", false)
+	Global.change_to_scene("res://scenes/introscene/introscene.tscn", false)
 
 func _on_quit_pressed() -> void:
 	get_tree().quit()
