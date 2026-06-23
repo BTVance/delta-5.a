@@ -2,6 +2,31 @@
 
 [ext_resource type="Script" uid="uid://d4hi8rq8eqt56" path="res://fighters/monsters/ps5/ps_5.gd" id="1_51c7g"]
 [ext_resource type="Texture2D" uid="uid://u545add77qxf" path="res://fighters/monsters/ps5/res/spinngroachspritesheet.png" id="2_6hftq"]
+[ext_resource type="Texture2D" uid="uid://0f41cqobcici" path="res://fighters/monsters/ps5/res/ps5box/piss_0000.png" id="3_0guot"]
+[ext_resource type="Texture2D" uid="uid://dwm7l2auy5eq3" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0000.png" id="3_o5k2l"]
+[ext_resource type="Texture2D" uid="uid://0mcvs2mhlnxs" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0001.png" id="4_chnab"]
+[ext_resource type="Texture2D" uid="uid://bd6a6myha1a7j" path="res://fighters/monsters/ps5/res/ps5box/piss_0001.png" id="4_ivxag"]
+[ext_resource type="Texture2D" uid="uid://buuvx6o70cddf" path="res://fighters/monsters/ps5/res/ps5box/piss_0002.png" id="5_jhbn5"]
+[ext_resource type="Texture2D" uid="uid://cd8ro5bwrcodh" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0002.png" id="5_v8t8u"]
+[ext_resource type="Texture2D" uid="uid://dy335e3ohnusd" path="res://fighters/monsters/ps5/res/ps5box/piss_0003.png" id="6_goxx1"]
+[ext_resource type="Texture2D" uid="uid://dyusc4sf00l6i" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0003.png" id="6_whble"]
+[ext_resource type="Texture2D" uid="uid://d3ogjdum0qiwf" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0004.png" id="7_71s8s"]
+[ext_resource type="Texture2D" uid="uid://v4tbyikebw4e" path="res://fighters/monsters/ps5/res/ps5box/piss_0004.png" id="7_svv4a"]
+[ext_resource type="Texture2D" uid="uid://ce070n4juhred" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0005.png" id="8_804f1"]
+[ext_resource type="Texture2D" uid="uid://dbj0ftjmwm5qc" path="res://fighters/monsters/ps5/res/ps5box/piss_0006.png" id="8_t7icu"]
+[ext_resource type="Texture2D" uid="uid://d2pq0kvfew8f1" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0006.png" id="9_o05ph"]
+[ext_resource type="Texture2D" uid="uid://bhpgvhvuampdo" path="res://fighters/monsters/ps5/res/ps5box/piss_0007.png" id="9_q26b6"]
+[ext_resource type="Texture2D" uid="uid://cetkmfsxk8pab" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0007.png" id="10_do2sy"]
+[ext_resource type="Texture2D" uid="uid://pl1nauogyo0n" path="res://fighters/monsters/ps5/res/ps5box/piss_0008.png" id="10_hveo4"]
+[ext_resource type="Texture2D" uid="uid://dmid7sum4xse8" path="res://fighters/monsters/ps5/res/ps5box/piss_0009.png" id="11_clb3h"]
+[ext_resource type="Texture2D" uid="uid://ycw1kvhd77qu" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0008.png" id="11_yu35f"]
+[ext_resource type="Texture2D" uid="uid://6lhofv5cjxmq" path="res://fighters/monsters/ps5/res/ps5box/piss_0010.png" id="12_o5k2l"]
+[ext_resource type="Texture2D" uid="uid://c08toodlp7u5x" path="res://fighters/monsters/ps5/res/ps5box/piss_0011.png" id="13_chnab"]
+[ext_resource type="Texture2D" uid="uid://cx4ulyh24m8hl" path="res://fighters/monsters/ps5/res/ps5box/piss_0012.png" id="14_v8t8u"]
+[ext_resource type="Texture2D" uid="uid://ccrm8vgixalhf" path="res://fighters/monsters/ps5/res/ps5box/piss_0013.png" id="15_whble"]
+[ext_resource type="Texture2D" uid="uid://bxxcsbu62te2r" path="res://fighters/monsters/ps5/res/ps5box/piss_0014.png" id="16_71s8s"]
+[ext_resource type="Texture2D" uid="uid://ctvt17tuk6bix" path="res://fighters/monsters/ps5/res/ps5box/piss_0015.png" id="17_804f1"]
+[ext_resource type="Texture2D" uid="uid://gpwv0v3nyw8r" path="res://fighters/monsters/ps5/res/ps5box/piss_0016.png" id="18_o05ph"]
 
 [sub_resource type="Animation" id="Animation_ohejw"]
 length = 0.001
@@ -16,6 +41,42 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_6hftq")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite:hframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [5]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite:vframes")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [10]
 }
 
 [sub_resource type="Animation" id="Animation_d5ora"]
@@ -34,9 +95,46 @@ tracks/0/keys = {
 "update": 1,
 "values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
 }
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_6hftq")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite:hframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [5]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite:vframes")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [10]
+}
 
-[sub_resource type="Animation" id="Animation_6hftq"]
-resource_name = "ps5box"
+[sub_resource type="Animation" id="Animation_aq7pq"]
+resource_name = "ps5_hit"
+length = 0.8
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -44,17 +142,205 @@ tracks/0/path = NodePath("Sprite:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(),
-"transitions": PackedFloat32Array(),
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": []
+"values": [ExtResource("3_o5k2l"), ExtResource("4_chnab"), ExtResource("5_v8t8u"), ExtResource("6_whble"), ExtResource("7_71s8s"), ExtResource("8_804f1"), ExtResource("9_o05ph"), ExtResource("10_do2sy"), ExtResource("11_yu35f")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_6hftq"]
+resource_name = "ps5box"
+length = 1.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:hframes")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:vframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("3_0guot"), ExtResource("4_ivxag"), ExtResource("4_ivxag"), ExtResource("5_jhbn5"), ExtResource("6_goxx1"), ExtResource("7_svv4a"), ExtResource("7_svv4a"), ExtResource("8_t7icu"), ExtResource("9_q26b6"), ExtResource("10_hveo4"), ExtResource("11_clb3h"), ExtResource("12_o5k2l"), ExtResource("13_chnab"), ExtResource("14_v8t8u"), ExtResource("15_whble"), ExtResource("16_71s8s"), ExtResource("17_804f1"), ExtResource("18_o05ph")]
+}
+
+[sub_resource type="Animation" id="Animation_5f5ws"]
+resource_name = "ps5box_fall"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:hframes")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:vframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("3_0guot"), ExtResource("4_ivxag"), ExtResource("4_ivxag"), ExtResource("5_jhbn5"), ExtResource("6_goxx1"), ExtResource("7_svv4a"), ExtResource("7_svv4a"), ExtResource("8_t7icu"), ExtResource("9_q26b6"), ExtResource("10_hveo4"), ExtResource("11_clb3h")]
+}
+
+[sub_resource type="Animation" id="Animation_v3yjp"]
+resource_name = "ps5box_idle"
+length = 0.3
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:hframes")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:vframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("3_0guot"), ExtResource("4_ivxag"), ExtResource("4_ivxag"), ExtResource("5_jhbn5"), ExtResource("6_goxx1")]
+}
+
+[sub_resource type="Animation" id="Animation_jkrok"]
+resource_name = "roach_hit"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("18_o05ph"), ExtResource("17_804f1"), ExtResource("16_71s8s"), ExtResource("15_whble"), ExtResource("14_v8t8u")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_gdi3i"]
 _data = {
 &"RESET": SubResource("Animation_ohejw"),
 &"final_form": SubResource("Animation_d5ora"),
-&"ps5box": SubResource("Animation_6hftq")
+&"ps5_hit": SubResource("Animation_aq7pq"),
+&"ps5box": SubResource("Animation_6hftq"),
+&"ps5box_fall": SubResource("Animation_5f5ws"),
+&"ps5box_idle": SubResource("Animation_v3yjp"),
+&"roach_hit": SubResource("Animation_jkrok")
 }
 
 [node name="PS5" type="Node2D" unique_id=1996999536]

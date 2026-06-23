@@ -176,5 +176,4 @@ position_smoothing_enabled = true
 position = Vector2(-4.7683716e-07, 1)
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_w0qnv")
-animation = &"walk_up"
-frame_progress = 0.058671623
+animation = &"idle_down"

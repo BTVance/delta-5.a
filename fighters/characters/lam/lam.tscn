@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ec606lv4jtyp"]
+
+[ext_resource type="Script" uid="uid://ckrje46sid4rb" path="res://fighters/characters/lam/lam.gd" id="1_ljc0s"]
+
+[node name="Lam" type="Node2D" unique_id=1460508794]
+script = ExtResource("1_ljc0s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=656614715]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1592280041]

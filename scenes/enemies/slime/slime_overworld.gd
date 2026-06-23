@@ -26,6 +26,7 @@ func _physics_process(delta):
 		var direction := global_position.direction_to(player.global_position)
 		global_position += direction * speed * delta
 
+
 func _on_body_entered(body):
 	print("ENTERED:", body.name)
 

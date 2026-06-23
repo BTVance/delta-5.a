@@ -7,6 +7,10 @@
 [ext_resource type="PackedScene" uid="uid://bj5t7lq4a0jb5" path="res://scenes/enemies/mifrog/mifrog.tscn" id="6_0wbp6"]
 [ext_resource type="PackedScene" uid="uid://30iorvs0pcc0" path="res://scenes/enemies/slime/slime_overworld.tscn" id="6_b1b42"]
 [ext_resource type="PackedScene" uid="uid://2oijxdi7n01j" path="res://scenes/DialogueBox/dialogue_box.tscn" id="7_0wbp6"]
+[ext_resource type="PackedScene" uid="uid://dopc5btpr1s45" path="res://scenes/Inventory/inventory.tscn" id="8_bduoi"]
+[ext_resource type="PackedScene" uid="uid://ctuv66h0omglq" path="res://scenes/npcs/moss/moss.tscn" id="8_lvsx0"]
+[ext_resource type="Resource" uid="uid://dm1pwalxreln4" path="res://holdables/items/Rock_Candy.tres" id="10_lia7k"]
+[ext_resource type="PackedScene" uid="uid://ddnxj14w3slv8" path="res://scenes/lam/lam.tscn" id="11_ff0t0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_criu7"]
 texture = ExtResource("1_jvs31")
@@ -742,12 +746,10 @@ tile_set = SubResource("TileSet_0wbp6")
 position = Vector2(-2, 1)
 
 [node name="SlimeOverworld" parent="." unique_id=1208925573 instance=ExtResource("6_b1b42")]
-position = Vector2(380, -26)
+position = Vector2(491, -199)
 
 [node name="Mifrog" parent="." unique_id=1026187132 instance=ExtResource("6_0wbp6")]
 position = Vector2(245, -79)
-dialogue_sound = null
-dialogue_lines = null
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=516724778]
 
@@ -756,3 +758,12 @@ offset_left = -804.0
 offset_top = -810.0
 offset_right = -804.0
 offset_bottom = -610.0
+
+[node name="Inventory" parent="CanvasLayer" unique_id=110761721 instance=ExtResource("8_bduoi")]
+
+[node name="Moss" parent="." unique_id=674061768 instance=ExtResource("8_lvsx0")]
+position = Vector2(48, -18)
+rock_candy = ExtResource("10_lia7k")
+
+[node name="Lam" parent="." unique_id=2024944865 instance=ExtResource("11_ff0t0")]
+position = Vector2(321, -36)

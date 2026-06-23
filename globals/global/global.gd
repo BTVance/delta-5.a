@@ -29,6 +29,7 @@ var current_battle : Battle
 
 # The current chapter number affects how much money is earned from a battle.
 var chapter := 2
+var money := 0
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
@@ -73,6 +74,15 @@ func get_idle_line() -> String:
 
 func delete_item(p_item: int) -> void:
 	items.pop_at(p_item)
+
+func add_item(item: Item) -> void:
+	if item == null:
+		print("Tried to add null item")
+		return
+
+	items.append(item)
+	print("Added item:", item)
+	print("Inventory size:", items.size())
 
 func change_to_scene(p_scene_path: String, p_fade := true) -> void:
 	if p_fade:
@@ -163,3 +173,21 @@ func setup_default_party():
 	if characters.is_empty():
 		var andy := andy_scene.instantiate()
 		characters.append(andy)
+
+#money storage
+func add_money(amount: int):
+	money += amount
+
+func spend_money(amount: int):
+	money = max(0, money - amount)
+	
+#add party member
+func add_party_member(character: Character) -> void:
+	if character == null:
+		return
+
+	for existing in characters:
+		if existing.title == character.title:
+			return
+
+	characters.append(character)

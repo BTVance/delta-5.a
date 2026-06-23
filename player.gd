@@ -8,7 +8,15 @@ var last_direction := Vector2.DOWN
 
 var interact_target = null
 
+var position_history: Array[Vector2] = []
+
+
 func _physics_process(_delta):
+	position_history.push_front(global_position)
+
+	if position_history.size() > 60:
+		position_history.pop_back()
+	
 	if Global.player_locked:
 		velocity = Vector2.ZERO
 		play_idle()

@@ -163,6 +163,7 @@ func monster_killed(p_monster: Monster, p_context: DefeatContext) -> void:
 		for character: Character in Global.characters:
 			character.do_animation(Character.Animations.IDLE)
 		var money : int = floori((total_money * Global.chapter / 4) * money_multiplier)
+		Global.money += money
 		Global.display_text.emit("  * You won!\n[color=#000]----[/color]Got %d EXP and %dD$." % [total_xp, money], true)
 		await Global.text_finished
 		Global.change_to_scene(Global.return_scene)

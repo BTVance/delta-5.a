@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://d1i2koneejhkf"]
+
+[ext_resource type="Texture2D" uid="uid://bljkv8i6pqfi3" path="res://scenes/Inventory/res/hudicons.png" id="1_jwg71"]
+
+[resource]
+atlas = ExtResource("1_jwg71")
+region = Rect2(11.200043, 76.79999, 33.599976, 24)

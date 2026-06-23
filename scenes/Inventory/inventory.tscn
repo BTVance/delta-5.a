@@ -1,0 +1,329 @@
+[gd_scene format=3 uid="uid://dopc5btpr1s45"]
+
+[ext_resource type="Script" uid="uid://cujwcxq4a2go0" path="res://scenes/Inventory/inventory.gd" id="1_wri4e"]
+[ext_resource type="Texture2D" uid="uid://dyrv8lvqhoqhq" path="res://scenes/Inventory/icons/item_dark.tres" id="2_eqmjb"]
+[ext_resource type="Texture2D" uid="uid://jdy3jqmaq0mm" path="res://scenes/Inventory/icons/item_selected.tres" id="2_qkbrb"]
+[ext_resource type="Texture2D" uid="uid://bkh6cqjhguxmp" path="res://scenes/Inventory/icons/equip_dark.tres" id="3_vurr0"]
+[ext_resource type="Texture2D" uid="uid://dourr1ecj03kr" path="res://scenes/Inventory/icons/equip_selected.tres" id="4_cwxwp"]
+[ext_resource type="Texture2D" uid="uid://4ngekiefrkyy" path="res://scenes/Inventory/icons/magic_dark.tres" id="4_qkbrb"]
+[ext_resource type="Texture2D" uid="uid://c5md6g3ddkekd" path="res://scenes/Inventory/icons/config_dark.tres" id="5_cwxwp"]
+[ext_resource type="Texture2D" uid="uid://cnlbxmyo63x50" path="res://scenes/Inventory/icons/magic_selected.tres" id="6_f7oi6"]
+[ext_resource type="Texture2D" uid="uid://d1i2koneejhkf" path="res://scenes/Inventory/icons/config_selected.tres" id="8_6m8pn"]
+[ext_resource type="Texture2D" uid="uid://b0mx4qepjjvn" path="res://globals/global/res/heart.png" id="10_6m8pn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wri4e"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6m8pn"]
+bg_color = Color(0.02, 0.02, 0.02, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cixpm"]
+bg_color = Color(0.01, 0.01, 0.01, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvbia"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tsvxu"]
+bg_color = Color(0.01, 0.01, 0.01, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[node name="Inventory" type="Control" unique_id=110761721]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wri4e")
+item_selected = ExtResource("2_qkbrb")
+item_dark = ExtResource("2_eqmjb")
+equip_selected = ExtResource("4_cwxwp")
+equip_dark = ExtResource("3_vurr0")
+magic_selected = ExtResource("6_f7oi6")
+magic_dark = ExtResource("4_qkbrb")
+config_selected = ExtResource("8_6m8pn")
+config_dark = ExtResource("5_cwxwp")
+metadata/_edit_use_anchors_ = true
+
+[node name="Background" type="Panel" parent="." unique_id=1082095827]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wri4e")
+
+[node name="Control" type="Control" parent="." unique_id=1695771113]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MainPanel" type="Panel" parent="." unique_id=366294839]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 110.0
+offset_right = -40.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="ItemContainer" type="Control" parent="MainPanel" unique_id=1809684655]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="ItemList" type="ItemList" parent="MainPanel/ItemContainer" unique_id=1064343314]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 59.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="DescriptionLabel" type="Label" parent="MainPanel/ItemContainer" unique_id=1212737882]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 143.0
+offset_right = 304.0
+offset_bottom = 175.0
+metadata/_edit_use_anchors_ = true
+
+[node name="ActionTabs" type="HBoxContainer" parent="MainPanel/ItemContainer" unique_id=541419543]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 48.0
+offset_top = 12.0
+offset_right = -43.0
+offset_bottom = 44.0
+grow_horizontal = 2
+
+[node name="UseLabel" type="Label" parent="MainPanel/ItemContainer/ActionTabs" unique_id=849070342]
+layout_mode = 2
+size_flags_horizontal = 2
+text = "USE"
+
+[node name="TossLabel" type="Label" parent="MainPanel/ItemContainer/ActionTabs" unique_id=1619708153]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "TOSS"
+
+[node name="KeyLabel" type="Label" parent="MainPanel/ItemContainer/ActionTabs" unique_id=207638319]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 1
+text = "KEY"
+
+[node name="EquipContainer" type="Control" parent="MainPanel" unique_id=8980546]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="MainPanel/EquipContainer" unique_id=546348141]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 2
+
+[node name="CharacterPanel" type="Panel" parent="MainPanel/EquipContainer/GridContainer" unique_id=1218990363]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_6m8pn")
+
+[node name="CharacterLabel" type="Label" parent="MainPanel/EquipContainer/GridContainer/CharacterPanel" unique_id=1534853818]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainPanel/EquipContainer/GridContainer/CharacterPanel" unique_id=1744614047]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -36.0
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CharacterNameLabel" type="Label" parent="MainPanel/EquipContainer/GridContainer/CharacterPanel/VBoxContainer" unique_id=540576514]
+layout_mode = 2
+
+[node name="CharacterPortrait" type="TextureRect" parent="MainPanel/EquipContainer/GridContainer/CharacterPanel/VBoxContainer" unique_id=945748844]
+layout_mode = 2
+
+[node name="CharacterInfoLabel" type="Label" parent="MainPanel/EquipContainer/GridContainer/CharacterPanel/VBoxContainer" unique_id=148843810]
+layout_mode = 2
+
+[node name="EquipmentPanel" type="Panel" parent="MainPanel/EquipContainer/GridContainer" unique_id=661878435]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_cixpm")
+
+[node name="EquipmentLabel" type="Label" parent="MainPanel/EquipContainer/GridContainer/EquipmentPanel" unique_id=147602333]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+
+[node name="StatsPanel" type="Panel" parent="MainPanel/EquipContainer/GridContainer" unique_id=1788823669]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_kvbia")
+
+[node name="StatsLabel" type="Label" parent="MainPanel/EquipContainer/GridContainer/StatsPanel" unique_id=1901851195]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+
+[node name="WeaponsPanel" type="Panel" parent="MainPanel/EquipContainer/GridContainer" unique_id=1583254269]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_tsvxu")
+
+[node name="WeaponsLabel" type="Label" parent="MainPanel/EquipContainer/GridContainer/WeaponsPanel" unique_id=976240332]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+
+[node name="MagicContainer" type="Control" parent="MainPanel" unique_id=1452012723]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ConfigContainer" type="Control" parent="MainPanel" unique_id=1478721255]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Heart" type="TextureRect" parent="." unique_id=2106148503]
+layout_mode = 0
+offset_right = 17.0
+offset_bottom = 26.0
+texture = ExtResource("10_6m8pn")
+stretch_mode = 2
+
+[node name="TopTabs" type="HBoxContainer" parent="." unique_id=1367759619]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 85.0
+offset_right = -119.0
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="ItemDark" type="TextureRect" parent="TopTabs" unique_id=1208177370]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("2_eqmjb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="EquipDark" type="TextureRect" parent="TopTabs" unique_id=1602881024]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("3_vurr0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MagicDark" type="TextureRect" parent="TopTabs" unique_id=141452955]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 8
+texture = ExtResource("4_qkbrb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ConfigDark" type="TextureRect" parent="TopTabs" unique_id=899426390]
+custom_minimum_size = Vector2(64, 48)
+layout_mode = 2
+size_flags_horizontal = 8
+texture = ExtResource("5_cwxwp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1529597708]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.0046875
+anchor_bottom = 0.035416666
+offset_right = 75.0
+offset_bottom = 38.0
+metadata/_edit_use_anchors_ = true
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=718880174]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -78.0
+offset_right = -3.0
+offset_bottom = 59.0
+grow_horizontal = 0
+
+[connection signal="item_selected" from="MainPanel/ItemContainer/ItemList" to="." method="_on_item_list_item_selected"]
