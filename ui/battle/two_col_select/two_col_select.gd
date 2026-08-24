@@ -12,18 +12,28 @@ func initialize_panels() -> void:
 	super()
 
 func set_selected_item(p_item: int) -> void:
-	$Description.text = visible_items[p_item].description
-	$TP.text = str(roundi(visible_items[p_item].tp)) + "%"
-	$Clip/Items.position.y = 3.0
-	$Arrows.visible = visible_items.size() > 6
-	if $Arrows.visible:
-		if p_item < 6:
-			$Arrows/UpArrow.visible = false
-			$Arrows/DownArrow.visible = true
-		else:
-			$Arrows/UpArrow.visible = true
-			$Arrows/DownArrow.visible = false
-			$Clip/Items.position.y -= 102.0
+	if visible_items.is_empty():
+		$Description.text = ""
+		$TP.text = ""
+		return
+
+	if p_item < 0 or p_item >= visible_items.size():
+		return
+
+	var item = visible_items[p_item]
+
+	if item == null:
+		$Description.text = ""
+		$TP.text = ""
+		return
+
+	$Description.text = item.description
+
+	if show_tp:
+		$TP.text = str(roundi(item.tp)) + "%"
+	else:
+		$TP.text = ""
+
 
 func add_item(p_name: String, p_description := "", p_tp := 0.0) -> void:
 	var new_item: TwoColItem = two_col_item_scene.instantiate()

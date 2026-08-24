@@ -14,7 +14,9 @@ var position_history: Array[Vector2] = []
 
 @export var dialogue_sound := "snd_moss"
 @export var before_join_lines: Array[String] = [
-	"Hey, can I come with you?"
+	"Shalom.",
+	"Lovely to see you this time of night.",
+	"Do you want to go on an adventure?",
 ]
 
 @export var after_join_lines: Array[String] = [
@@ -92,6 +94,9 @@ func become_follower():
 		follow_target.interact_target = null
 
 	$TalkArea.monitoring = false
+
+	# Disable physical collision
+	$CollisionShape2D.disabled = true
 
 func talk() -> void:
 	if joined:

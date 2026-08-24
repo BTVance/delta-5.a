@@ -202,7 +202,7 @@ shape = SubResource("CircleShape2D_84m7n")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=546192573]
 sprite_frames = SubResource("SpriteFrames_alntc")
-animation = &"idle_up"
+animation = &"idle_left"
 
 [node name="TalkArea" type="Area2D" parent="." unique_id=1724604363]
 script = ExtResource("3_uae2w")

@@ -5,6 +5,9 @@ extends Node
 var return_scene := ""
 var return_position := Vector2.ZERO
 var andy_scene := preload("res://fighters/characters/andy/andy.tscn")
+#Save stuff
+var current_save_slot := -1
+var player_name := "ANDY"
 enum {
 	FIGHT, ACT, ITEM, SPARE, DEFEND
 }
@@ -191,3 +194,27 @@ func add_party_member(character: Character) -> void:
 			return
 
 	characters.append(character)
+#save
+const SAVE_PATH := "user://save.json"
+
+func save_game() -> void:
+	var player := get_tree().get_first_node_in_group("player")
+
+	var save_data := {
+		"scene": get_tree().current_scene.scene_file_path,
+		"player_position": {
+			"x": player.global_position.x,
+			"y": player.global_position.y
+		},
+		"money": money,
+		"chapter": chapter
+	}
+
+
+	var file := FileAccess.open(SAVE_PATH, FileAccess.WRITE)
+	file.store_string(JSON.stringify(save_data))
+	file.close()
+
+	print("GAME SAVED:", save_data)
+func get_save_path(slot: int) -> String:
+	return "user://save_%d.json" % slot

@@ -55,4 +55,3 @@ func start_battle():
 	]
 
 	Global.change_to_scene("res://scenes/battle/battle.tscn")
-#Global.change_to_scene("res://scenes/battle/battle.tscn")

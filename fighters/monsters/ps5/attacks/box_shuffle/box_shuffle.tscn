@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b5g825qmxdd0p"]
+
+[ext_resource type="Script" uid="uid://bo5inubcodk3n" path="res://fighters/monsters/ps5/attacks/box_shuffle/box_shuffle.gd" id="1_r2gm1"]
+[ext_resource type="Texture2D" uid="uid://bgvrtkvwmyh48" path="res://fighters/monsters/ps5/attacks/box_shuffle/res/cardboardbox.png" id="2_ndler"]
+[ext_resource type="Script" uid="uid://dc7rkbf607smp" path="res://fighters/monsters/ps5/attacks/box_shuffle/base_box.gd" id="2_r2gm1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ndler"]
+size = Vector2(27, 27)
+
+[node name="box_shuffle" type="Node2D" unique_id=1262321812]
+script = ExtResource("1_r2gm1")
+
+[node name="BaseBox" type="Area2D" parent="." unique_id=1481366964]
+visible = false
+script = ExtResource("2_r2gm1")
+metadata/_custom_type_script = "uid://l1dijweo3y2y"
+
+[node name="Sprite2D" type="Sprite2D" parent="BaseBox" unique_id=59816244]
+texture = ExtResource("2_ndler")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BaseBox" unique_id=298311566]
+position = Vector2(-0.5, -0.5)
+shape = SubResource("RectangleShape2D_ndler")
+
+[node name="boxes" type="Node2D" parent="." unique_id=1630635019]
+
+[connection signal="body_entered" from="BaseBox" to="BaseBox" method="_on_body_entered"]

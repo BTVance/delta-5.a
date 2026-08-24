@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://b135gkkn7rxui"]
+
+[ext_resource type="Script" uid="uid://ckrspmsbiprt5" path="res://scenes/save/save.gd" id="1_kam3g"]
+[ext_resource type="Texture2D" uid="uid://b0itw2njglkr5" path="res://scenes/save/res/save.png" id="1_r3jx0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tsxt5"]
+
+[sub_resource type="Animation" id="Animation_r3jx0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_tsxt5"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_q02rd"]
+_data = {
+&"RESET": SubResource("Animation_r3jx0"),
+&"idle": SubResource("Animation_tsxt5")
+}
+
+[node name="Save" type="Area2D" unique_id=971725818]
+script = ExtResource("1_kam3g")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1549751699]
+texture = ExtResource("1_r3jx0")
+hframes = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1998045201]
+shape = SubResource("CircleShape2D_tsxt5")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=191128075]
+libraries/ = SubResource("AnimationLibrary_q02rd")
+autoplay = &"idle"

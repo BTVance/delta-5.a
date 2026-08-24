@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d0j0n8y6viekm"]
+
+[ext_resource type="Script" uid="uid://b4prmbil1g4ny" path="res://scenes/Inventory/inventorymenus/item/inventory_item_menu.gd" id="1_r0dnn"]
+
+[node name="InventoryItemMenu" type="Control" unique_id=1861897361]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_r0dnn")
+
+[node name="ItemsVBox" type="VBoxContainer" parent="." unique_id=2047832691]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DescriptionLabel" type="Label" parent="." unique_id=331996400]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 32.0

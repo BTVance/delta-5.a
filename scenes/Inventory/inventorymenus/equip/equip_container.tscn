@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://mpjfib8dhspe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6m8pn"]
+bg_color = Color(0.02, 0.02, 0.02, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cixpm"]
+bg_color = Color(0.01, 0.01, 0.01, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvbia"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tsvxu"]
+bg_color = Color(0.01, 0.01, 0.01, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[node name="EquipMenu" type="Control" unique_id=840186923]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=752073614]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 2
+
+[node name="CharacterPanel" type="Panel" parent="GridContainer" unique_id=1908747819]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_6m8pn")
+
+[node name="CharacterLabel" type="Label" parent="GridContainer/CharacterPanel" unique_id=1426984730]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GridContainer/CharacterPanel" unique_id=741804605]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -36.0
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CharacterNameLabel" type="Label" parent="GridContainer/CharacterPanel/VBoxContainer" unique_id=760247778]
+layout_mode = 2
+
+[node name="CharacterPortrait" type="TextureRect" parent="GridContainer/CharacterPanel/VBoxContainer" unique_id=98711831]
+layout_mode = 2
+
+[node name="CharacterInfoLabel" type="Label" parent="GridContainer/CharacterPanel/VBoxContainer" unique_id=2077863170]
+layout_mode = 2
+
+[node name="EquipmentPanel" type="Panel" parent="GridContainer" unique_id=740652319]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_cixpm")
+
+[node name="EquipmentLabel" type="Label" parent="GridContainer/EquipmentPanel" unique_id=1595688977]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+
+[node name="StatsPanel" type="Panel" parent="GridContainer" unique_id=670738101]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_kvbia")
+
+[node name="StatsLabel" type="Label" parent="GridContainer/StatsPanel" unique_id=1368435011]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+
+[node name="WeaponsPanel" type="Panel" parent="GridContainer" unique_id=132108785]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_tsvxu")
+
+[node name="WeaponsLabel" type="Label" parent="GridContainer/WeaponsPanel" unique_id=1585493909]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2

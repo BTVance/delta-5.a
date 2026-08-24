@@ -16,7 +16,6 @@ func hide_text() -> void:
 
 func show_text(p_text: String, p_requires_input: bool) -> void:
 	show()
-	print("SHOW_TEXT FIRED:", p_text)
 
 	text_box.text = p_text
 	Global.displaying_text = true
@@ -24,26 +23,29 @@ func show_text(p_text: String, p_requires_input: bool) -> void:
 	require_input = p_requires_input
 
 func _ready() -> void:
-	hide()
-	await get_tree().process_frame
-	Global.display_text.connect(show_text)
-	anchors_preset = Control.PRESET_BOTTOM_WIDE
-	size = Vector2(560, 120)
-	position = Vector2(40, 340)
+	var viewport_size := get_viewport_rect().size
+
+	size = Vector2(560, 105)
+	position = Vector2(
+	(viewport_size.x - size.x) / 2.0,
+	viewport_size.y - size.y - 30.0
+	)
+
 	$Panel.position = Vector2.ZERO
 	$Panel.size = size
 
-	$TextBox.position = Vector2(20, 15)
-	$TextBox.size = Vector2(520, 90)
+	$TextBox.position = Vector2(20, 12)
+	$TextBox.size = Vector2(520, 75)
 
 	hide()
-	Global.display_text.connect(show_text)
 
-#func _unhandled_key_input(event: InputEvent) -> void:
-	#if event.is_action("confirm") and event.is_pressed():
-		#if text_box.visible_ratio >= 1.0 and require_input and Global.displaying_text:
-			#Global.text_finished.emit()
-			#hide_text()
+	await get_tree().process_frame
+
+	if !Global.display_text.is_connected(show_text):
+		Global.display_text.connect(show_text)
+
+	if !Global.text_finished.is_connected(hide_text):
+		Global.text_finished.connect(hide_text)
 
 func _physics_process(_delta: float) -> void:
 	if Global.displaying_text and text_box.visible_ratio < 1.0:

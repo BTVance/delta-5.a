@@ -11,6 +11,8 @@
 [ext_resource type="PackedScene" uid="uid://ctuv66h0omglq" path="res://scenes/npcs/moss/moss.tscn" id="8_lvsx0"]
 [ext_resource type="Resource" uid="uid://dm1pwalxreln4" path="res://holdables/items/Rock_Candy.tres" id="10_lia7k"]
 [ext_resource type="PackedScene" uid="uid://ddnxj14w3slv8" path="res://scenes/lam/lam.tscn" id="11_ff0t0"]
+[ext_resource type="PackedScene" uid="uid://b135gkkn7rxui" path="res://scenes/save/save.tscn" id="12_8is1o"]
+[ext_resource type="PackedScene" uid="uid://by687eyh2r1d4" path="res://scenes/enemies/ps5/overworld_ps_5.tscn" id="13_6hgi4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_criu7"]
 texture = ExtResource("1_jvs31")
@@ -752,6 +754,7 @@ position = Vector2(491, -199)
 position = Vector2(245, -79)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=516724778]
+visible = false
 
 [node name="DialogueBox" parent="CanvasLayer" unique_id=596529098 instance=ExtResource("7_0wbp6")]
 offset_left = -804.0
@@ -767,3 +770,9 @@ rock_candy = ExtResource("10_lia7k")
 
 [node name="Lam" parent="." unique_id=2024944865 instance=ExtResource("11_ff0t0")]
 position = Vector2(321, -36)
+
+[node name="Save" parent="." unique_id=971725818 instance=ExtResource("12_8is1o")]
+position = Vector2(203, -28)
+
+[node name="OverworldPs5" parent="." unique_id=1708330311 instance=ExtResource("13_6hgi4")]
+position = Vector2(413, -15)

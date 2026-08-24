@@ -64,8 +64,13 @@ func get_acts(p_monster: Monster) -> Array[Act]:
 	return acts
 
 func get_spells() -> Array[Spell]:
-	return spells if !spells.is_empty() else [Spell.new()]
+	if !spells.is_empty():
+		return spells
 
+	var fallback_spells: Array[Spell] = []
+	fallback_spells.append(Spell.new())
+	return fallback_spells
+	
 func prep_attack() -> void:
 	do_animation(Animations.PREP_ATTACK)
 

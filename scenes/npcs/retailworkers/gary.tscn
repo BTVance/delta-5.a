@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dk2wfwtkxhrtj"]
+
+[ext_resource type="Script" uid="uid://iq7tdees5n1k" path="res://scenes/npcs/retailworkers/gary.gd" id="1_jcy3i"]
+[ext_resource type="Texture2D" uid="uid://dteraurgkeueq" path="res://scenes/npcs/retailworkers/gary.png" id="2_oj8wx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fb6al"]
+size = Vector2(20, 57)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8lcl6"]
+size = Vector2(65, 76)
+
+[node name="Gary" type="CharacterBody2D" unique_id=674061768]
+script = ExtResource("1_jcy3i")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1525874642]
+texture = ExtResource("2_oj8wx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=85663079]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_fb6al")
+
+[node name="TalkArea" type="Area2D" parent="." unique_id=369959903]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TalkArea" unique_id=1116612872]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_8lcl6")
+
+[connection signal="body_entered" from="TalkArea" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="TalkArea" to="." method="_on_area_2d_body_exited"]

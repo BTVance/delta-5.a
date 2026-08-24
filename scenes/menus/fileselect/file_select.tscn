@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://8q3sq58wl6xt"]
+
+[ext_resource type="Script" uid="uid://ckvboh5s8qp8j" path="res://scenes/menus/fileselect/file_select.gd" id="1_bvgm3"]
+[ext_resource type="Script" uid="uid://ct2hgipc75wbq" path="res://scenes/menus/fileselect/heart.gd" id="1_cyb4x"]
+[ext_resource type="Texture2D" uid="uid://b0mx4qepjjvn" path="res://globals/global/res/heart.png" id="2_1li8w"]
+
+[node name="FileSelect" type="Node2D" unique_id=1262226303]
+script = ExtResource("1_bvgm3")
+
+[node name="Heart" type="Sprite2D" parent="." unique_id=766546171]
+texture = ExtResource("2_1li8w")
+script = ExtResource("1_cyb4x")
+
+[node name="Slot1" type="Panel" parent="." unique_id=287649704]
+offset_left = 110.0
+offset_top = 80.0
+offset_right = 530.0
+offset_bottom = 160.0
+
+[node name="NameLabel" type="Label" parent="Slot1" unique_id=1735407516]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 15.0
+offset_right = 265.0
+offset_bottom = 47.0
+
+[node name="InfoLabel" type="Label" parent="Slot1" unique_id=918296509]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 15.0
+offset_right = 320.0
+offset_bottom = 47.0
+
+[node name="Slot2" type="Panel" parent="." unique_id=555138078]
+offset_left = 110.0
+offset_top = 170.0
+offset_right = 530.0
+offset_bottom = 250.0
+
+[node name="NameLabel" type="Label" parent="Slot2" unique_id=1731062230]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 15.0
+offset_right = 265.0
+offset_bottom = 47.0
+
+[node name="InfoLabel" type="Label" parent="Slot2" unique_id=1745811467]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 15.0
+offset_right = 320.0
+offset_bottom = 47.0
+
+[node name="Slot3" type="Panel" parent="." unique_id=1825216839]
+offset_left = 110.0
+offset_top = 260.0
+offset_right = 530.0
+offset_bottom = 340.0
+
+[node name="NameLabel" type="Label" parent="Slot3" unique_id=692156822]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 15.0
+offset_right = 265.0
+offset_bottom = 47.0
+
+[node name="InfoLabel" type="Label" parent="Slot3" unique_id=270679084]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 15.0
+offset_right = 320.0
+offset_bottom = 47.0
+
+[node name="Copy" type="Button" parent="." unique_id=1117926315]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Erase" type="Button" parent="." unique_id=757797757]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="NameEntry" type="Control" parent="." unique_id=1483698338]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 150.0
+offset_top = 150.0
+offset_right = 490.0
+offset_bottom = 300.0
+
+[node name="NamePanel" type="Panel" parent="NameEntry" unique_id=1953389963]
+modulate = Color(0.01, 0.01, 0.01, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PromptLabel" type="Label" parent="NameEntry" unique_id=201331511]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 320.0
+offset_bottom = 52.0
+text = "\"ENTER YOUR NAME\""
+
+[node name="LineEdit" type="LineEdit" parent="NameEntry" unique_id=1222821400]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 65.0
+offset_right = 320.0
+offset_bottom = 105.0
+max_length = 12

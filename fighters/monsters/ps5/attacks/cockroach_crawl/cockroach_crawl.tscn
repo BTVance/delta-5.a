@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://sqwpbxkniavl"]
+
+[ext_resource type="Script" uid="uid://l1dijweo3y2y" path="res://pellets/pellet.gd" id="1_mnk7t"]
+[ext_resource type="Script" uid="uid://cyfmten1jjbd7" path="res://fighters/monsters/ps5/attacks/cockroach_crawl/cockroach_crawl.gd" id="1_nqyhk"]
+[ext_resource type="Texture2D" uid="uid://dvyiw6xn8fdi1" path="res://fighters/monsters/ps5/attacks/cockroach_crawl/res/roachy.png" id="2_nqyhk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ftudo"]
+radius = 6.0
+
+[node name="CockroachCrawl" type="Node2D" unique_id=459943836]
+scale = Vector2(2, 2)
+script = ExtResource("1_nqyhk")
+
+[node name="Pellet" type="Area2D" parent="." unique_id=2121572399]
+collision_layer = 2
+script = ExtResource("1_mnk7t")
+damage = 8
+graze_points = 2
+shield_repelled = true
+metadata/_custom_type_script = "uid://l1dijweo3y2y"
+
+[node name="Sprite2D" type="Sprite2D" parent="Pellet" unique_id=2092403983]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_nqyhk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pellet" unique_id=984935770]
+shape = SubResource("CircleShape2D_ftudo")
+
+[connection signal="body_entered" from="Pellet" to="Pellet" method="_on_body_entered"]

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Act" format=3 uid="uid://b1j3m5pi10a4j"]
+
+[ext_resource type="Script" uid="uid://bwvvm6kvpsqi1" path="res://fighters/act.gd" id="1_k0g67"]
+
+[resource]
+script = ExtResource("1_k0g67")
+title = "Return"
+text = "  * You tried to return this item to your local retailer
+  * It seems offended..."
+spare_percent = 10
+metadata/_custom_type_script = "uid://bwvvm6kvpsqi1"

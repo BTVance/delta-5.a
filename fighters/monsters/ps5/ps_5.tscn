@@ -2,11 +2,15 @@
 
 [ext_resource type="Script" uid="uid://d4hi8rq8eqt56" path="res://fighters/monsters/ps5/ps_5.gd" id="1_51c7g"]
 [ext_resource type="Texture2D" uid="uid://u545add77qxf" path="res://fighters/monsters/ps5/res/spinngroachspritesheet.png" id="2_6hftq"]
+[ext_resource type="Script" uid="uid://bwvvm6kvpsqi1" path="res://fighters/act.gd" id="2_chnab"]
 [ext_resource type="Texture2D" uid="uid://0f41cqobcici" path="res://fighters/monsters/ps5/res/ps5box/piss_0000.png" id="3_0guot"]
+[ext_resource type="Resource" uid="uid://cyo46y5bdkaxq" path="res://fighters/monsters/ps5/acts/talk.tres" id="3_71s8s"]
 [ext_resource type="Texture2D" uid="uid://dwm7l2auy5eq3" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0000.png" id="3_o5k2l"]
+[ext_resource type="Resource" uid="uid://ddkbdnlvfym8b" path="res://fighters/monsters/ps5/acts/squish.tres" id="4_804f1"]
 [ext_resource type="Texture2D" uid="uid://0mcvs2mhlnxs" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0001.png" id="4_chnab"]
 [ext_resource type="Texture2D" uid="uid://bd6a6myha1a7j" path="res://fighters/monsters/ps5/res/ps5box/piss_0001.png" id="4_ivxag"]
 [ext_resource type="Texture2D" uid="uid://buuvx6o70cddf" path="res://fighters/monsters/ps5/res/ps5box/piss_0002.png" id="5_jhbn5"]
+[ext_resource type="Resource" uid="uid://b1j3m5pi10a4j" path="res://fighters/monsters/ps5/acts/Return.tres" id="5_o05ph"]
 [ext_resource type="Texture2D" uid="uid://cd8ro5bwrcodh" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0002.png" id="5_v8t8u"]
 [ext_resource type="Texture2D" uid="uid://dy335e3ohnusd" path="res://fighters/monsters/ps5/res/ps5box/piss_0003.png" id="6_goxx1"]
 [ext_resource type="Texture2D" uid="uid://dyusc4sf00l6i" path="res://fighters/monsters/ps5/res/ps5box/pissHit_0003.png" id="6_whble"]
@@ -345,6 +349,19 @@ _data = {
 
 [node name="PS5" type="Node2D" unique_id=1996999536]
 script = ExtResource("1_51c7g")
+description = "* PS5 Box - You don't want to be anywhere near this thing when  [color=#000]----[/color] it opens [color=#000]----[/color]"
+acts = Array[ExtResource("2_chnab")]([ExtResource("3_71s8s"), ExtResource("4_804f1"), ExtResource("5_o05ph")])
+idle_lines = PackedStringArray("* The box shakes menacingly...", " * I wish I could return this!", " * Apparently you can play an MMORPG with this...", "* It wants to achieve enlightenment", " * I\'m not sure you can win this...")
+opening_line_singular = "  * An eery shaking box approaches"
+opening_line_plural = "  * Multiple boxes approach."
+title = "PS5"
+base_fighter_stats = Dictionary[int, int]({
+0: 230,
+1: 7,
+2: 10,
+4: 2
+})
+main_sprite = NodePath("Sprite")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1280028298]
 texture = ExtResource("2_6hftq")

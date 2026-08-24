@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://b5wh1n6nigo65"]
+
+[ext_resource type="Texture2D" uid="uid://b0mx4qepjjvn" path="res://globals/global/res/heart.png" id="1_6tscp"]
+
+[node name="ConfigMenu" type="Control" unique_id=126044070]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="." unique_id=647656816]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 32.0
+
+[node name="OptionsVBox" type="VBoxContainer" parent="." unique_id=1248751062]
+custom_minimum_size = Vector2(380, 24)
+layout_mode = 0
+offset_left = 90.0
+offset_top = 45.0
+offset_right = 470.0
+offset_bottom = 341.0
+theme_override_constants/separation = 8
+
+[node name="MasterVolumeLabel" type="Label" parent="OptionsVBox" unique_id=307464178]
+layout_mode = 2
+
+[node name="ControlsLabel" type="Label" parent="OptionsVBox" unique_id=1872700035]
+layout_mode = 2
+
+[node name="SimplifyVFXLabel" type="Label" parent="OptionsVBox" unique_id=699232779]
+layout_mode = 2
+
+[node name="FullscreenLabel" type="Label" parent="OptionsVBox" unique_id=975481927]
+layout_mode = 2
+
+[node name="AutoRunLabel" type="Label" parent="OptionsVBox" unique_id=157338985]
+layout_mode = 2
+
+[node name="ReturnTitleLabel" type="Label" parent="OptionsVBox" unique_id=601032680]
+layout_mode = 2
+
+[node name="BackLabel" type="Label" parent="OptionsVBox" unique_id=659405113]
+layout_mode = 2
+
+[node name="Heart" type="TextureRect" parent="." unique_id=813715827]
+layout_mode = 0
+offset_right = 20.0
+offset_bottom = 20.0
+texture = ExtResource("1_6tscp")
